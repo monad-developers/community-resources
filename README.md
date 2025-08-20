@@ -48,7 +48,7 @@ Blockchain data pipelines, made simple. Say goodbye to indexing, wasting gas on 
 [SendBlocks Custom Indexer Example](https://github.com/sendblocks/custom-indexer-example)
 #### Capsule Wallet: 
 Capsule enables apps to easily and securely bring users onchain with social signin and integrated onramps. Capsule embedded wallets ensure the highest levels of security and key recoverability without compromising on user experience or principles of self custody.\
-[Capsule Wallet Getting Started](https://docs.usecapsule.com/getting-started/initial-setup)\
+[Capsule Wallet Getting Started](https://docs.getpara.com/getting-started/initial-setup)\
 [Capsule Wallet Demo](http://demo.beta.usecapsule.com/)\
 [Capsule Wallet](http://usecapsule.com/)
 #### Switchboard Oracle:
