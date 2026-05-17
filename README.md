@@ -67,3 +67,8 @@ Biconomy provides Account Abstraction APIs for a wide range of uses cases and po
 Wallet Connect is an easy way to get started with wallet integration across web3.\
 [Wallet Connect for Telegram Mini Apps](https://docs.reown.com/appkit/features/telegram-mini-appshttps://t.me/appkit_test_ggr_bot)\
 [Reown Docs](https://docs.reown.com/)
+#### PuddleSwap:
+PuddleSwap is a static, no-backend DEX for Monad Testnet. Swap any ERC-20 via USDC, USDT, or WMON star routing; create pools in one flow; no signup, no KYC. Useful for builders who need test liquidity or a reference DEX UX on testnet.\
+[PuddleSwap App](https://app.puddleswap.org)\
+[Star Routing Explainer](https://app.puddleswap.org/learn/star-routing)\
+[Add Monad Testnet to MetaMask](https://app.puddleswap.org/learn/add-monad-testnet-to-metamask)
