@@ -67,3 +67,7 @@ Biconomy provides Account Abstraction APIs for a wide range of uses cases and po
 Wallet Connect is an easy way to get started with wallet integration across web3.\
 [Wallet Connect for Telegram Mini Apps](https://docs.reown.com/appkit/features/telegram-mini-appshttps://t.me/appkit_test_ggr_bot)\
 [Reown Docs](https://docs.reown.com/)
+
+#### SQD Portal
+Query historical and real-time Monad blocks, transactions, and event logs over HTTP. The dataset guide includes a runnable block-range query.\
+[Monad dataset and quickstart](https://docs.sqd.dev/en/data/evm/monad-mainnet#quick-start)
