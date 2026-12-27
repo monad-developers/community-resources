@@ -14,7 +14,8 @@ Community suggested resources for development on Monad.
 [Solidity Patterns](https://fravoll.github.io/solidity-patterns/)\
 [Cookbook.dev](https://www.cookbook.dev/)\
 [Smart Contract Engineer](https://www.youtube.com/@smartcontractprogrammer)
-[Super-Sol by SorellaLabs Solidity Templates](https://github.com/SorellaLabs/super-sol)
+[Super-Sol by SorellaLabs Solidity Templates](https://github.com/SorellaLabs/super-sol)\
+[Monad-Safe — catch Ethereum→Monad footguns in CI (gas-limit, 10 MON reserve, async finality…)](https://github.com/docteurgyver-gif/monad-safe)
 
 
 ### Web/Client Side Development
